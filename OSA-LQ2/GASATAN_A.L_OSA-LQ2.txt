@@ -1,0 +1,195 @@
+Microsoft Windows [Version 10.0.19045.3324]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Admin>cd downloads
+
+C:\Users\Admin\Downloads>md OSA-LQ2
+
+C:\Users\Admin\Downloads>cd OSA-LQ2
+
+C:\Users\Admin\Downloads\OSA-LQ2>md CS3A CS3B CS3C
+
+C:\Users\Admin\Downloads\OSA-LQ2>cd CS3A
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3A>md Subjects
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3A>md Students
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3A>cd ..
+
+C:\Users\Admin\Downloads\OSA-LQ2>cd CS3B
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3B>md Subjects
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3B>md Students
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3B>cd ..
+
+C:\Users\Admin\Downloads\OSA-LQ2>cd CS3C
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3C>md Subjects
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3C>md Students
+
+C:\Users\Admin\Downloads\OSA-LQ2\CS3C>cd ..
+
+C:\Users\Admin\Downloads\OSA-LQ2>echo Dr.Helen Evelyn Valdez> CS3_Adviser.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>move CS3_Adviser.txt CS3A && copy CS3A\CS3_Adviser.txt CS3B && copy CS3A\CS3_Adviser.txt CS3C
+        1 file(s) moved.
+        1 file(s) copied.
+        1 file(s) copied.
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3C\CS_Adviser.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3B\CS3_Adviser.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3C\CS3_Adviser.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>echo a> Subjects.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad Subjects.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>move Subjects.txt CS3A\Subjects\Subjects.txt CS3B\Subjects && copy CS3A\Subjects\Subjects.txt CS3C\Subjects
+The syntax of the command is incorrect.
+
+C:\Users\Admin\Downloads\OSA-LQ2>move Subjects.txt CS3A\Subjects && copy CS3A\Subjects\Subjects.txt CS3B\Subjects && copy CS3A\Subjects\Subjects.txt CS3C\Subjects
+        1 file(s) moved.
+        1 file(s) copied.
+        1 file(s) copied.
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3B\Subjects\Subjects.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3C\Subjects\Subjects.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>echo a> Students.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad Students.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>move Students.txt CS3A\Students
+        1 file(s) moved.
+
+C:\Users\Admin\Downloads\OSA-LQ2>copy CS3A\Students\Students.txt CS3B\Students && copy CS3A\Students\Students.txt CS3C\Students
+        1 file(s) copied.
+        1 file(s) copied.
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3B\Students\Students.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>notepad CS3C\Students\Students.txt
+
+C:\Users\Admin\Downloads\OSA-LQ2>fc CS3A\Students\Students.txt CS3B\Students\Students.txt Comparing files CS3A\STUDENTS\Students.txt and CS3B\STUDENTS\STUDENTS.TXT ***** CS3A\STUDENTS\Students\students.txt
+FC: Invalid Switch
+
+Comparing files CS3A\STUDENTS\Students.txt and CS3B\STUDENTS\STUDENTS.TXT
+***** CS3A\STUDENTS\Students.txt
+A
+B
+C
+Student Name: Juan Dela Cruz
+Student Name: Rizalino Jose
+Student Name: Olivero Andres
+1
+2
+3
+Student Name: Rica Rafaela
+Student Name: Ancho Vie
+Student Name: Bago Ong
+X
+Y
+Z
+***** CS3B\STUDENTS\STUDENTS.TXT
+
+Student Name: Path Is
+Student Name: Suk Angi Locano
+Student Name: Papri kha
+*****
+
+
+C:\Users\Admin\Downloads\OSA-LQ2>fc CS3B\Students\Students.txt CS3C\Students\Students.txt Comparing files CS3B\STUDENTS\STUDENTS>TXT ***** CS3B\STUDENTS\Students.txt
+FC: Invalid Switch
+
+
+C:\Users\Admin\Downloads\OSA-LQ2>fc CS3B\Students\Students.txt CS3C\Students\Students.txt Comparing files CS3B\STUDENTS\STUDENTS>TXT ***** CS3B\STUDENTS\Students.txt
+FC: Invalid Switch
+
+
+C:\Users\Admin\Downloads\OSA-LQ2>FC: Invalid Switchfc CS3B\Students\Students.txt CS3C\Students\Students.txt Comparing files CS3B\STUDENTS\Students.txt and CS3C\STUDENTS\STUDENTS>TXT ***** CS3B\STUDENTS\Students.txt
+'FC:' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Admin\Downloads\OSA-LQ2>fc CS3B\Students\Students.txt CS3C\
+FC: cannot open CS3C\ - No such file or folder
+
+
+C:\Users\Admin\Downloads\OSA-LQ2>fc CS3B\Students\Students.txt CS3C\Students\Students.txt Comparing files CS3B\STUDENTS\Students.txt and CS3C\STUDENTS\STUDENTS.TXT ***** CS3B\STUDENTS\Students.txt
+FC: Invalid Switch
+
+Comparing files CS3B\STUDENTS\Students.txt and CS3C\STUDENTS\STUDENTS.TXT
+***** CS3B\STUDENTS\Students.txt
+
+Student Name: Path Is
+Student Name: Suk Angi Locano
+Student Name: Papri kha
+***** CS3C\STUDENTS\STUDENTS.TXT
+
+Student Name: Pam Inta
+Student Name: Coco Nate Ovli
+Student Name: Atsue Teh
+*****
+
+
+C:\Users\Admin\Downloads\OSA-LQ2>dir /s *.txt
+ Volume in drive C is Micro 10
+ Volume Serial Number is E8E3-959C
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3A
+
+09/12/2025  04:22 PM                24 CS3_Adviser.txt
+               1 File(s)             24 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3A\Students
+
+09/12/2025  04:56 PM               191 Students.txt
+               1 File(s)            191 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3A\Subjects
+
+09/12/2025  04:42 PM               233 Subjects.txt
+               1 File(s)            233 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3B
+
+09/12/2025  04:36 PM                19 CS3_Adviser.txt
+               1 File(s)             19 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3B\Students
+
+09/12/2025  05:03 PM                81 Students.txt
+               1 File(s)             81 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3B\Subjects
+
+09/12/2025  04:50 PM               115 Subjects.txt
+               1 File(s)            115 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3C
+
+09/12/2025  04:37 PM                20 CS3_Adviser.txt
+09/12/2025  04:32 PM                18 CS_Adviser.txt
+               2 File(s)             38 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3C\Students
+
+09/12/2025  05:06 PM                81 Students.txt
+               1 File(s)             81 bytes
+
+ Directory of C:\Users\Admin\Downloads\OSA-LQ2\CS3C\Subjects
+
+09/12/2025  04:52 PM               109 Subjects.txt
+               1 File(s)            109 bytes
+
+     Total Files Listed:
+              10 File(s)            891 bytes
+               0 Dir(s)   3,044,478,976 bytes free
+
+C:\Users\Admin\Downloads\OSA-LQ2>

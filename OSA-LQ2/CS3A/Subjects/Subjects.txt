@@ -1,0 +1,15 @@
+A
+B
+C
+Subject Code: Cs 310
+Subject Title: Communication and Networks
+Subject Instructor: Dr. Avpril S.Evangelista
+1
+2
+3
+Subject Code: Cs 301
+Subject Title: Operating Systems
+Subject Instructor: Cliff Owen Pascua
+X
+Y
+Z
